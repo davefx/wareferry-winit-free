@@ -3,7 +3,7 @@
         'name' => 'davefx/wareferry-for-winit',
         'pretty_version' => 'dev-main',
         'version' => 'dev-main',
-        'reference' => '3db79df686c7f97b21df3252cb74804d3db44074',
+        'reference' => '846bbb585163c81a3de7a55890ba9ce8bbcc0445',
         'type' => 'wordpress-plugin',
         'install_path' => __DIR__ . '/../../',
         'aliases' => array(),
@@ -13,7 +13,7 @@
         'davefx/wareferry-for-winit' => array(
             'pretty_version' => 'dev-main',
             'version' => 'dev-main',
-            'reference' => '3db79df686c7f97b21df3252cb74804d3db44074',
+            'reference' => '846bbb585163c81a3de7a55890ba9ce8bbcc0445',
             'type' => 'wordpress-plugin',
             'install_path' => __DIR__ . '/../../',
             'aliases' => array(),

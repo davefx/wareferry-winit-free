@@ -79,7 +79,7 @@ final class WinitFulfiller implements FulfillerInterface {
 			'token'         => array(
 				'title'       => __( 'Seller token', 'wareferry-for-winit' ),
 				'type'        => 'password',
-				'description' => __( 'From your WINIT seller account (Personal centre → System settings → Get token) or from authorising the app. It lasts 18 months, and refreshing it invalidates every app authorisation.', 'wareferry-for-winit' ),
+				'description' => __( 'From your WINIT seller account (Personal centre → System settings → Get token) or from authorising the app. It stays valid until you revoke the authorisation; refreshing the token invalidates every app authorisation.', 'wareferry-for-winit' ),
 			),
 			'client_id'     => array(
 				'title' => __( 'Client ID', 'wareferry-for-winit' ),

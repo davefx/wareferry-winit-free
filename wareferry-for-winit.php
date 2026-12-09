@@ -4,7 +4,7 @@
  * Plugin Name:          Wareferry for WINIT
  * Plugin URI:           https://davefx.com/
  * Description:          Send WooCommerce orders to your WINIT fulfilment warehouse and track them until delivery. Not affiliated with or endorsed by WINIT.
- * Version:              0.1.7
+ * Version:              0.1.8
  * Requires at least:    7.0
  * Requires PHP:         7.4
  * Requires Plugins:     woocommerce
@@ -39,7 +39,7 @@ defined( 'ABSPATH' ) || exit;
 if ( function_exists( 'wfwinit_fs' ) ) {
     wfwinit_fs()->set_basename( false, __FILE__ );
 } else {
-    define( 'WFWINIT_VERSION', '0.1.7' );
+    define( 'WFWINIT_VERSION', '0.1.8' );
     define( 'WFWINIT_PLUGIN_FILE', __FILE__ );
     define( 'WFWINIT_PLUGIN_DIR', plugin_dir_path( __FILE__ ) );
     define( 'WFWINIT_PLUGIN_URL', plugin_dir_url( __FILE__ ) );

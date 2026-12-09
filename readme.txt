@@ -6,7 +6,7 @@ Tested up to: 7.1
 Requires PHP: 7.4
 WC requires at least: 10.0
 WC tested up to: 11.3
-Stable tag: 0.1.7
+Stable tag: 0.1.8
 License: GPLv3 or later
 License URI: https://www.gnu.org/licenses/gpl-3.0.html
 
@@ -106,6 +106,10 @@ Most of WINIT's delivery methods require it, so keep the phone field enabled at 
 Yes, WINIT may split an order. The plugin looks up every WINIT order made from yours and shows all their tracking numbers.
 
 == Changelog ==
+
+= 0.1.8 =
+* The warehouse list no longer guesses a country from the warehouse code: WINIT confirmed the code prefix is not a reliable country.
+* The token help text no longer says authorisations expire after 18 months: they stay valid until you revoke them.
 
 = 0.1.7 =
 * The "More plugins" list is included in the plugin: nothing is downloaded from davefx.com any more.

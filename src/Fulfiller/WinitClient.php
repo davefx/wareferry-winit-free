@@ -169,8 +169,8 @@ final class WinitClient implements FulfilmentClientInterface, CancelsOrdersInter
 	/**
 	 * Every warehouse the seller can use.
 	 *
-	 * WINIT returns a free-text address but no country code, and advises inferring the country
-	 * from the warehouse name (2026-12-04, e.g. "USWC"). See warehouse_country().
+	 * WINIT returns a free-text address but no country code. The code prefix ("USWC") is not a
+	 * reliable country either (WINIT, 2026-12-09), so no country is guessed.
 	 *
 	 * @return Warehouse[]
 	 * @throws ApiException When the call fails.
@@ -181,7 +181,7 @@ final class WinitClient implements FulfilmentClientInterface, CancelsOrdersInter
 		foreach ( $this->warehouse_rows() as $row ) {
 			$code         = self::text( $row, 'warehouseCode' );
 			$name         = self::text( $row, 'warehouseName' );
-			$warehouses[] = new Warehouse( $code, '' !== $name ? $name : $code, self::warehouse_country( $code ) );
+			$warehouses[] = new Warehouse( $code, '' !== $name ? $name : $code, '' );
 		}
 
 		return $warehouses;
@@ -792,19 +792,6 @@ final class WinitClient implements FulfilmentClientInterface, CancelsOrdersInter
 		);
 	}
 
-	/**
-	 * Country of a warehouse from the first two letters of its code (USWC, AUME, DE0001), as
-	 * WINIT advises; UK means GB. Empty when the code does not start with two letters.
-	 *
-	 * @param string $code Warehouse code.
-	 */
-	private static function warehouse_country( string $code ): string {
-		if ( 1 !== preg_match( '/^([A-Z]{2})/', strtoupper( $code ), $match ) ) {
-			return '';
-		}
-
-		return 'UK' === $match[1] ? 'GB' : $match[1];
-	}
 
 	/**
 	 * Raw warehouse rows from queryWarehouse.

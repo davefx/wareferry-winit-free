@@ -668,7 +668,7 @@ msgid "Seller token"
 msgstr ""
 
 #: src/Fulfiller/WinitFulfiller.php:82
-msgid "From your WINIT seller account (Personal centre → System settings → Get token) or from authorising the app. It lasts 18 months, and refreshing it invalidates every app authorisation."
+msgid "From your WINIT seller account (Personal centre → System settings → Get token) or from authorising the app. It stays valid until you revoke the authorisation; refreshing the token invalidates every app authorisation."
 msgstr ""
 
 #: src/Fulfiller/WinitFulfiller.php:85
