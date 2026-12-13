@@ -109,6 +109,7 @@ class ComposerStaticInit5207c67d16a6ddfa97563d7ec8f96d4d
         'Wareferry\\Winit\\Premium\\Core\\ExpiryEmail' => __DIR__ . '/../..' . '/src/Premium/Core/ExpiryEmail.php',
         'Wareferry\\Winit\\Premium\\Core\\MigrationPro' => __DIR__ . '/../..' . '/src/Premium/Core/MigrationPro.php',
         'Wareferry\\Winit\\Premium\\Core\\PartialShipmentEmail' => __DIR__ . '/../..' . '/src/Premium/Core/PartialShipmentEmail.php',
+        'Wareferry\\Winit\\Premium\\Core\\PartialShipmentNotifier' => __DIR__ . '/../..' . '/src/Premium/Core/PartialShipmentNotifier.php',
         'Wareferry\\Winit\\Premium\\Core\\ProductRegistrar' => __DIR__ . '/../..' . '/src/Premium/Core/ProductRegistrar.php',
         'Wareferry\\Winit\\Premium\\Core\\Router' => __DIR__ . '/../..' . '/src/Premium/Core/Router.php',
         'Wareferry\\Winit\\Premium\\Core\\RoutingSettings' => __DIR__ . '/../..' . '/src/Premium/Core/RoutingSettings.php',

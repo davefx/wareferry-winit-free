@@ -6,7 +6,7 @@ Tested up to: 7.1
 Requires PHP: 7.4
 WC requires at least: 10.0
 WC tested up to: 11.3
-Stable tag: 0.1.8
+Stable tag: 0.1.9
 License: GPLv3 or later
 License URI: https://www.gnu.org/licenses/gpl-3.0.html
 
@@ -106,6 +106,14 @@ Most of WINIT's delivery methods require it, so keep the phone field enabled at 
 Yes, WINIT may split an order. The plugin looks up every WINIT order made from yours and shows all their tracking numbers.
 
 == Changelog ==
+
+= 0.1.9 =
+* Pro: fixed a fatal error ("Class WC_Email not found") that could stop the Pro version from loading.
+* On local and development sites, the settings screen and the connection test say when the simulated warehouse is in use and how to turn it off, and its warehouse and service lists are no longer kept after switching to the real API.
+* An order check that finds the same state again no longer adds an order note.
+* The fulfiller assigned to each order line is no longer shown as item meta on the order screen.
+* Pro: the batches panel shows only on products this plugin handles, with a Warehouse column when the batches are in more than one warehouse.
+* Pro: the batch report names variations in plain text.
 
 = 0.1.8 =
 * The warehouse list no longer guesses a country from the warehouse code: WINIT confirmed the code prefix is not a reliable country.

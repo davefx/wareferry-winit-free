@@ -94,6 +94,7 @@ return array(
     'Wareferry\\Winit\\Premium\\Core\\ExpiryEmail' => $baseDir . '/src/Premium/Core/ExpiryEmail.php',
     'Wareferry\\Winit\\Premium\\Core\\MigrationPro' => $baseDir . '/src/Premium/Core/MigrationPro.php',
     'Wareferry\\Winit\\Premium\\Core\\PartialShipmentEmail' => $baseDir . '/src/Premium/Core/PartialShipmentEmail.php',
+    'Wareferry\\Winit\\Premium\\Core\\PartialShipmentNotifier' => $baseDir . '/src/Premium/Core/PartialShipmentNotifier.php',
     'Wareferry\\Winit\\Premium\\Core\\ProductRegistrar' => $baseDir . '/src/Premium/Core/ProductRegistrar.php',
     'Wareferry\\Winit\\Premium\\Core\\Router' => $baseDir . '/src/Premium/Core/Router.php',
     'Wareferry\\Winit\\Premium\\Core\\RoutingSettings' => $baseDir . '/src/Premium/Core/RoutingSettings.php',
