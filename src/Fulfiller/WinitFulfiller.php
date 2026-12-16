@@ -60,7 +60,7 @@ final class WinitFulfiller implements FulfillerInterface {
 			'winit_title'   => array(
 				'title'       => __( 'WINIT account', 'wareferry-for-winit' ),
 				'type'        => 'title',
-				'description' => __( 'Create an app on WINIT\'s developer portal (developer.winit.com.cn) to get its client ID, client secret and platform code, and authorise it with your WINIT seller account. Sandbox apps are under "Sandbox test" in the portal.', 'wareferry-for-winit' ),
+				'description' => __( 'The plugin connects through your own app on WINIT\'s developer portal, so its secret stays in your store. 1) Sign in to developer.winit.com.cn with your WINIT seller account and create an app under My apps (我的应用). 2) Copy its client ID, client secret and app code. 3) In the app\'s Manage page, open Get authorisation link (获取授权链接), sign in as the seller and copy the account and token it shows. 4) Enter the five values below, save and test the connection. Sandbox apps are under Sandbox test (沙箱测试). Step by step: https://wareferry.com/support/manual/#winit', 'wareferry-for-winit' ),
 			),
 			'environment'   => array(
 				'title'   => __( 'Environment', 'wareferry-for-winit' ),
@@ -79,20 +79,22 @@ final class WinitFulfiller implements FulfillerInterface {
 			'token'         => array(
 				'title'       => __( 'Seller token', 'wareferry-for-winit' ),
 				'type'        => 'password',
-				'description' => __( 'From your WINIT seller account (Personal centre → System settings → Get token) or from authorising the app. It stays valid until you revoke the authorisation; refreshing the token invalidates every app authorisation.', 'wareferry-for-winit' ),
+				'description' => __( 'The token shown after you open your app\'s authorisation link and sign in as the seller. It stays valid until you revoke the authorisation; refreshing the token in WINIT invalidates every app authorisation, and you would have to authorise the app again.', 'wareferry-for-winit' ),
 			),
 			'client_id'     => array(
-				'title' => __( 'Client ID', 'wareferry-for-winit' ),
-				'type'  => 'text',
+				'title'       => __( 'Client ID', 'wareferry-for-winit' ),
+				'type'        => 'text',
+				'description' => __( 'From your own app on WINIT\'s developer portal (My apps → Manage).', 'wareferry-for-winit' ),
 			),
 			'client_secret' => array(
-				'title' => __( 'Client secret', 'wareferry-for-winit' ),
-				'type'  => 'password',
+				'title'       => __( 'Client secret', 'wareferry-for-winit' ),
+				'type'        => 'password',
+				'description' => __( 'From your own app on WINIT\'s developer portal. Keep it private: it signs every request.', 'wareferry-for-winit' ),
 			),
 			'platform'      => array(
 				'title'       => __( 'Platform code', 'wareferry-for-winit' ),
 				'type'        => 'text',
-				'description' => __( 'The app code given when the app was created.', 'wareferry-for-winit' ),
+				'description' => __( 'The app code (应用Code) of your own app, set when it was created.', 'wareferry-for-winit' ),
 			),
 		);
 	}

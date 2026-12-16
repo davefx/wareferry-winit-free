@@ -6,7 +6,7 @@ Tested up to: 7.2
 Requires PHP: 7.4
 WC requires at least: 10.0
 WC tested up to: 11.3
-Stable tag: 0.1.9
+Stable tag: 0.1.10
 License: GPLv3 or later
 License URI: https://www.gnu.org/licenses/gpl-3.0.html
 
@@ -75,7 +75,7 @@ The "More plugins" link at the bottom of this plugin's settings (WooCommerce > S
 
 = What do I need from WINIT? =
 
-A WINIT seller account (万邑联) with stock in a WINIT warehouse, and an app on WINIT's developer portal (developer.winit.com.cn). The plugin needs your seller account and token, and the app's client ID, client secret and platform code. It uses your own contract and credentials.
+A WINIT seller account (万邑联) with stock in a WINIT warehouse, and your own app on WINIT's developer portal (developer.winit.com.cn). Sign in there with your seller account, create the app under My apps (我的应用), and authorise it with its authorisation link (获取授权链接). The plugin then needs your seller account and token, and the app's client ID, client secret and platform code. The app is yours: its secret stays in your store, and your orders go straight from your store to WINIT. The manual has the steps: https://wareferry.com/support/manual/#winit
 
 = How do I try it without a WINIT account? =
 
@@ -106,6 +106,10 @@ Most of WINIT's delivery methods require it, so keep the phone field enabled at 
 Yes, WINIT may split an order. The plugin looks up every WINIT order made from yours and shows all their tracking numbers.
 
 == Changelog ==
+
+= 0.1.10 =
+* The settings screen walks through connecting with your own WINIT app: create it on the developer portal, authorise it, and copy the five values, with a link to the manual.
+* The connection test names exactly which WINIT values are missing, and a failed signature says what to check (the client secret, or a token refreshed after authorising).
 
 = 0.1.9 =
 * Pro: fixed a fatal error ("Class WC_Email not found") that could stop the Pro version from loading.

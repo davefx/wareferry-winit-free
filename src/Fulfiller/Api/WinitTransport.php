@@ -52,6 +52,11 @@ final class WinitTransport {
 	private const NOT_AUTHORISED = '03010250014';
 
 	/**
+	 * Signature failed.
+	 */
+	private const SIGNATURE_FAILED = '03010250005';
+
+	/**
 	 * WINIT's code for a seller order number (shipperOrderNo) that was already used, with
 	 * isRepeat = N. Undocumented; observed in the sandbox on 2026-11-30.
 	 */
@@ -178,7 +183,7 @@ final class WinitTransport {
 	 */
 	public function call( string $action, array $data, bool $retryable = true ) {
 		if ( ! $this->credentials->is_complete() ) {
-			throw new ApiException( new ApiError( ApiError::CODE_CONFIGURATION, 'The WINIT seller account, token, client ID, client secret and platform code are all required.' ) );
+			throw new ApiException( new ApiError( ApiError::CODE_CONFIGURATION, 'WINIT needs all five values from your own app and seller account. Missing: ' . implode( ', ', $this->credentials->missing() ) . '.' ) );
 		}
 
 		$attempt = 0;
@@ -316,6 +321,10 @@ final class WinitTransport {
 
 			if ( self::NOT_AUTHORISED === $code ) {
 				$message = self::not_authorised_message( $message );
+			}
+
+			if ( self::SIGNATURE_FAILED === $code ) {
+				$message = 'WINIT could not verify the request. Check that the client secret is the one of your app and the token the one its authorisation gave; if the token was refreshed in WINIT after authorising, authorise the app again and enter the new token. (WINIT: ' . $message . ')';
 			}
 
 			// The core looks for "duplicate" to check whether an earlier send did arrive.

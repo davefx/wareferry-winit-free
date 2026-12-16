@@ -2,14 +2,14 @@
 # This file is distributed under the GPLv3 or later.
 msgid ""
 msgstr ""
-"Project-Id-Version: Wareferry for WINIT 0.1.1\n"
+"Project-Id-Version: Wareferry for WINIT 0.1.10\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/wareferry-for-winit\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-11-23T06:34:11+00:00\n"
+"POT-Creation-Date: 2026-12-16T05:47:09+00:00\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "X-Generator: WP-CLI 2.12.0\n"
 "X-Domain: wareferry-for-winit\n"
@@ -39,15 +39,15 @@ msgstr ""
 msgid "https://davefx.com"
 msgstr ""
 
-#: src/Core/Admin/ConnectionTester.php:68
+#: src/Core/Admin/ConnectionTester.php:69
 msgid "Testing…"
 msgstr ""
 
-#: src/Core/Admin/ConnectionTester.php:69
+#: src/Core/Admin/ConnectionTester.php:70
 msgid "The test could not run."
 msgstr ""
 
-#: src/Core/Admin/ConnectionTester.php:81
+#: src/Core/Admin/ConnectionTester.php:82
 #: src/Core/Admin/OrderMetaBox.php:312
 #: src/Core/Family/MigrationAssistant.php:421
 #: src/Premium/Core/CostEstimates.php:180
@@ -58,17 +58,23 @@ msgstr ""
 msgid "You are not allowed to do this."
 msgstr ""
 
-#: src/Core/Admin/ConnectionTester.php:99
+#. translators: %s: PHP code to add to wp-config.php.
+#: src/Core/Admin/ConnectionTester.php:105
+#, php-format
+msgid "Connected to the simulated warehouse: no request left this site, so your credentials were not checked. To test them, add %s to wp-config.php."
+msgstr ""
+
+#: src/Core/Admin/ConnectionTester.php:114
 msgid "Connected. The credentials and account were accepted."
 msgstr ""
 
 #. translators: 1: error message from the fulfiller, 2: error code.
-#: src/Core/Admin/ConnectionTester.php:109
+#: src/Core/Admin/ConnectionTester.php:124
 #, php-format
 msgid "Connection failed: %1$s (%2$s)"
 msgstr ""
 
-#: src/Core/Admin/ConnectionTester.php:118
+#: src/Core/Admin/ConnectionTester.php:133
 msgid "Connection failed: the settings are incomplete or invalid."
 msgstr ""
 
@@ -122,63 +128,85 @@ msgid "Unknown action."
 msgstr ""
 
 #. translators: %s: fulfiller name.
-#: src/Core/Admin/SettingsIntegration.php:67
+#: src/Core/Admin/SettingsIntegration.php:68
 #, php-format
 msgid "Send orders to your %s warehouse and follow them until delivery. Your fulfiller never gets access to your store: only the orders and fields it needs are sent."
 msgstr ""
 
-#: src/Core/Admin/SettingsIntegration.php:87
+#: src/Core/Admin/SettingsIntegration.php:88
 msgid "Saved. Leave empty to keep it."
 msgstr ""
 
-#: src/Core/Admin/SettingsIntegration.php:97
-#: src/Core/Family/FamilyLayer.php:158
+#: src/Core/Admin/SettingsIntegration.php:98
+#: src/Core/Admin/SystemStatus.php:86
+msgid "Simulated warehouse"
+msgstr ""
+
+#. translators: %s: PHP code to add to wp-config.php.
+#: src/Core/Admin/SettingsIntegration.php:102
+#, php-format
+msgid "This is a local or development site, so orders, lists and the connection test use a simulated warehouse and nothing is sent. To use the real API, add %s to wp-config.php."
+msgstr ""
+
+#: src/Core/Admin/SettingsIntegration.php:112
+#: src/Core/Family/FamilyLayer.php:173
 msgid "Fulfilment"
 msgstr ""
 
-#: src/Core/Admin/SettingsIntegration.php:101
+#: src/Core/Admin/SettingsIntegration.php:116
+#: src/Premium/Core/BatchPanel.php:191
 #: src/Premium/Core/BatchReport.php:295
 msgid "Warehouse"
 msgstr ""
 
-#: src/Core/Admin/SettingsIntegration.php:105
+#: src/Core/Admin/SettingsIntegration.php:120
 msgid "Delivery service"
 msgstr ""
 
-#: src/Core/Admin/SettingsIntegration.php:107
+#: src/Core/Admin/SettingsIntegration.php:122
 msgid "Enter the code. Save valid credentials and a warehouse to choose from a list."
 msgstr ""
 
-#: src/Core/Admin/SettingsIntegration.php:114
+#: src/Core/Admin/SettingsIntegration.php:125
+msgid "Order reference prefix"
+msgstr ""
+
+#. translators: %d: maximum number of characters.
+#: src/Core/Admin/SettingsIntegration.php:131
+#, php-format
+msgid "Optional. Goes before the order number in the reference sent to the warehouse (for example SHOP1-1234). Use it when several stores share one warehouse account, or after reinstalling the store: warehouses can reject a reference they have seen before, even from a cancelled order. Letters, digits, hyphens and underscores, up to %d characters. Orders already sent keep their reference."
+msgstr ""
+
+#: src/Core/Admin/SettingsIntegration.php:141
 #: src/Core/Admin/SystemStatus.php:88
 msgid "Debug log"
 msgstr ""
 
-#: src/Core/Admin/SettingsIntegration.php:116
+#: src/Core/Admin/SettingsIntegration.php:143
 msgid "Log every API request and response (personal data and secrets are masked)"
 msgstr ""
 
-#: src/Core/Admin/SettingsIntegration.php:118
+#: src/Core/Admin/SettingsIntegration.php:145
 msgid "Logs are in WooCommerce → Status → Logs."
 msgstr ""
 
-#: src/Core/Admin/SettingsIntegration.php:121
+#: src/Core/Admin/SettingsIntegration.php:148
 msgid "Connection"
 msgstr ""
 
-#: src/Core/Admin/SettingsIntegration.php:204
+#: src/Core/Admin/SettingsIntegration.php:241
 msgid "Test connection"
 msgstr ""
 
-#: src/Core/Admin/SettingsIntegration.php:206
+#: src/Core/Admin/SettingsIntegration.php:243
 msgid "Uses the saved settings: save your changes first."
 msgstr ""
 
-#: src/Core/Admin/SettingsIntegration.php:226
+#: src/Core/Admin/SettingsIntegration.php:263
 msgid "— Select —"
 msgstr ""
 
-#: src/Core/Admin/SettingsIntegration.php:233
+#: src/Core/Admin/SettingsIntegration.php:270
 msgid "Enter the code. Save valid credentials to choose from a list."
 msgstr ""
 
@@ -188,10 +216,6 @@ msgstr ""
 
 #: src/Core/Admin/SystemStatus.php:86
 msgid "API"
-msgstr ""
-
-#: src/Core/Admin/SystemStatus.php:86
-msgid "Simulated warehouse"
 msgstr ""
 
 #: src/Core/Admin/SystemStatus.php:86
@@ -248,7 +272,7 @@ msgstr ""
 msgid "Reassign them"
 msgstr ""
 
-#: src/Core/Family/FamilyLayer.php:206
+#: src/Core/Family/FamilyLayer.php:221
 msgid "No product in this order is assigned to a warehouse."
 msgstr ""
 
@@ -376,6 +400,30 @@ msgstr ""
 msgid "Hide"
 msgstr ""
 
+#: src/Core/Order/CancelOnClose.php:76
+msgid "The order was closed in the store: asking the warehouse to cancel it."
+msgstr ""
+
+#: src/Core/Order/FailureNotice.php:72
+msgid "no reason given"
+msgstr ""
+
+#. translators: 1: order number, 2: fulfiller name.
+#: src/Core/Order/FailureNotice.php:75
+#, php-format
+msgid "Order #%1$s was not accepted by %2$s"
+msgstr ""
+
+#. translators: 1: order number, 2: fulfiller name, 3: reason, 4: link to the order.
+#: src/Core/Order/FailureNotice.php:79
+#, php-format
+msgid ""
+"Order #%1$s could not be sent to %2$s, which answered: %3$s\n"
+"\n"
+"The order will not be sent again on its own. Fix the problem and press \"Send\" on the order:\n"
+"%4$s"
+msgstr ""
+
 #: src/Core/Order/FulfilmentService.php:99
 msgid "This order has already been sent."
 msgstr ""
@@ -388,100 +436,100 @@ msgid "Not sent: %s"
 msgstr ""
 
 #. translators: %s: the order reference, or the message from the warehouse or the store.
-#: src/Core/Order/FulfilmentService.php:178
+#: src/Core/Order/FulfilmentService.php:182
 #, php-format
 msgid "Sent to the warehouse (reference %s)."
 msgstr ""
 
-#: src/Core/Order/FulfilmentService.php:184
+#: src/Core/Order/FulfilmentService.php:188
 msgid "Sent to the warehouse. Acceptance is checked automatically in the next minutes."
 msgstr ""
 
-#: src/Core/Order/FulfilmentService.php:196
+#: src/Core/Order/FulfilmentService.php:200
 msgid "There is nothing to check for this order."
 msgstr ""
 
-#: src/Core/Order/FulfilmentService.php:211
+#: src/Core/Order/FulfilmentService.php:215
 msgid "The warehouse does not show the order yet. It will be checked again before anything is sent again."
 msgstr ""
 
-#: src/Core/Order/FulfilmentService.php:216
+#: src/Core/Order/FulfilmentService.php:220
 msgid "The warehouse never received the order. You can send it again."
 msgstr ""
 
-#: src/Core/Order/FulfilmentService.php:220
+#: src/Core/Order/FulfilmentService.php:224
 msgid "The warehouse never received the order."
 msgstr ""
 
 #. translators: %s: the order reference, or the message from the warehouse or the store.
-#: src/Core/Order/FulfilmentService.php:227
+#: src/Core/Order/FulfilmentService.php:231
 #, php-format
 msgid "Could not check the order: %s"
 msgstr ""
 
-#: src/Core/Order/FulfilmentService.php:252
+#: src/Core/Order/FulfilmentService.php:256
 msgid "This warehouse does not allow cancelling orders through its API."
 msgstr ""
 
-#: src/Core/Order/FulfilmentService.php:256
+#: src/Core/Order/FulfilmentService.php:260
 msgid "This order cannot be cancelled at the warehouse in its current state."
 msgstr ""
 
 #. translators: %s: the order reference, or the message from the warehouse or the store.
-#: src/Core/Order/FulfilmentService.php:264
+#: src/Core/Order/FulfilmentService.php:268
 #, php-format
 msgid "The warehouse did not cancel the order: %s"
 msgstr ""
 
-#: src/Core/Order/FulfilmentService.php:271
-#: src/Core/Order/FulfilmentService.php:276
+#: src/Core/Order/FulfilmentService.php:275
+#: src/Core/Order/FulfilmentService.php:280
 msgid "Cancelled at the warehouse."
 msgstr ""
 
-#: src/Core/Order/FulfilmentService.php:308
+#: src/Core/Order/FulfilmentService.php:312
 msgid "Held back by a customisation on this site."
 msgstr ""
 
 #. translators: %s: the order reference, or the message from the warehouse or the store.
-#: src/Core/Order/FulfilmentService.php:366
+#: src/Core/Order/FulfilmentService.php:370
 #, php-format
 msgid "No clear answer from the warehouse (%s). The order status will be checked automatically before anything is sent again."
 msgstr ""
 
-#: src/Core/Order/FulfilmentService.php:370
+#: src/Core/Order/FulfilmentService.php:374
 msgid "No clear answer from the warehouse. The order will be checked automatically."
 msgstr ""
 
 #. translators: %s: the order reference, or the message from the warehouse or the store.
-#: src/Core/Order/FulfilmentService.php:381
-#: src/Core/Order/FulfilmentService.php:413
+#: src/Core/Order/FulfilmentService.php:385
+#: src/Core/Order/FulfilmentService.php:417
 #, php-format
 msgid "The warehouse rejected the order: %s"
 msgstr ""
 
 #. translators: %s: the order reference, or the message from the warehouse or the store.
-#: src/Core/Order/FulfilmentService.php:386
+#: src/Core/Order/FulfilmentService.php:390
 #, php-format
 msgid "Rejected: %s"
 msgstr ""
 
 #. translators: %s: the order reference, or the message from the warehouse or the store.
-#: src/Core/Order/FulfilmentService.php:407
+#: src/Core/Order/FulfilmentService.php:411
 #, php-format
 msgid "Accepted by the warehouse (warehouse order %s)."
 msgstr ""
 
 #. translators: %s: the order reference, or the message from the warehouse or the store.
-#: src/Core/Order/FulfilmentService.php:418
+#: src/Core/Order/FulfilmentService.php:422
 #, php-format
 msgid "The warehouse reports a problem: %s"
 msgstr ""
 
-#: src/Core/Order/FulfilmentService.php:473
+#: src/Core/Order/FulfilmentService.php:477
 msgid "Delivered."
 msgstr ""
 
-#: src/Core/Order/FulfilmentService.php:475
+#: src/Core/Order/FulfilmentService.php:479
 msgid "Shipped by the warehouse."
 msgstr ""
 
@@ -562,12 +610,12 @@ msgid "The order has no delivery address."
 msgstr ""
 
 #. translators: 1: fulfiller name, 2: REST API key descriptions.
-#: src/Core/Plugin.php:441
+#: src/Core/Plugin.php:445
 #, php-format
 msgid "This store has WooCommerce REST API keys that look like %1$s's own connector: %2$s."
 msgstr ""
 
-#: src/Core/Plugin.php:446
+#: src/Core/Plugin.php:450
 msgid "If that connector is still pulling orders, it and this plugin will both send the same orders. Use only one. With this plugin your fulfiller does not need those keys: you can revoke them in WooCommerce → Settings → Advanced → REST API."
 msgstr ""
 
@@ -640,7 +688,7 @@ msgid "WINIT account"
 msgstr ""
 
 #: src/Fulfiller/WinitFulfiller.php:63
-msgid "Create an app on WINIT's developer portal (developer.winit.com.cn) to get its client ID, client secret and platform code, and authorise it with your WINIT seller account. Sandbox apps are under \"Sandbox test\" in the portal."
+msgid "The plugin connects through your own app on WINIT's developer portal, so its secret stays in your store. 1) Sign in to developer.winit.com.cn with your WINIT seller account and create an app under My apps (我的应用). 2) Copy its client ID, client secret and app code. 3) In the app's Manage page, open Get authorisation link (获取授权链接), sign in as the seller and copy the account and token it shows. 4) Enter the five values below, save and test the connection. Sandbox apps are under Sandbox test (沙箱测试). Step by step: https://wareferry.com/support/manual/#winit"
 msgstr ""
 
 #: src/Fulfiller/WinitFulfiller.php:66
@@ -668,26 +716,34 @@ msgid "Seller token"
 msgstr ""
 
 #: src/Fulfiller/WinitFulfiller.php:82
-msgid "From your WINIT seller account (Personal centre → System settings → Get token) or from authorising the app. It stays valid until you revoke the authorisation; refreshing the token invalidates every app authorisation."
+msgid "The token shown after you open your app's authorisation link and sign in as the seller. It stays valid until you revoke the authorisation; refreshing the token in WINIT invalidates every app authorisation, and you would have to authorise the app again."
 msgstr ""
 
 #: src/Fulfiller/WinitFulfiller.php:85
 msgid "Client ID"
 msgstr ""
 
-#: src/Fulfiller/WinitFulfiller.php:89
+#: src/Fulfiller/WinitFulfiller.php:87
+msgid "From your own app on WINIT's developer portal (My apps → Manage)."
+msgstr ""
+
+#: src/Fulfiller/WinitFulfiller.php:90
 msgid "Client secret"
 msgstr ""
 
-#: src/Fulfiller/WinitFulfiller.php:93
-msgid "Platform code"
+#: src/Fulfiller/WinitFulfiller.php:92
+msgid "From your own app on WINIT's developer portal. Keep it private: it signs every request."
 msgstr ""
 
 #: src/Fulfiller/WinitFulfiller.php:95
-msgid "The app code given when the app was created."
+msgid "Platform code"
 msgstr ""
 
-#: src/Fulfiller/WinitFulfiller.php:145
+#: src/Fulfiller/WinitFulfiller.php:97
+msgid "The app code (应用Code) of your own app, set when it was created."
+msgstr ""
+
+#: src/Fulfiller/WinitFulfiller.php:147
 msgid "WINIT's open API servers (openapi.winit.com.cn)"
 msgstr ""
 
@@ -723,12 +779,18 @@ msgstr ""
 msgid "Mark the order as completed when all its shipments are delivered"
 msgstr ""
 
-#: src/Premium/Core/Automation.php:227
+#. translators: %s: the error message.
+#: src/Premium/Core/Automation.php:228
+#, php-format
+msgid "Unexpected error while checking the order: %s"
+msgstr ""
+
+#: src/Premium/Core/Automation.php:254
 msgid "All shipments delivered."
 msgstr ""
 
 #: src/Premium/Core/BatchPanel.php:145
-#: src/Premium/Core/StockSync.php:160
+#: src/Premium/Core/StockSync.php:191
 msgid "Minimum shelf life to sell (days)"
 msgstr ""
 
@@ -741,95 +803,95 @@ msgid "Batches expiring sooner do not count as stock. Leave empty to use the sto
 msgstr ""
 
 #. translators: %s: fulfiller name.
-#: src/Premium/Core/BatchPanel.php:168
+#: src/Premium/Core/BatchPanel.php:164
 #, php-format
 msgid "Batches at %s"
 msgstr ""
 
-#: src/Premium/Core/BatchPanel.php:173
+#: src/Premium/Core/BatchPanel.php:169
 msgid "Not synced yet. Batches appear after the next stock sync."
 msgstr ""
 
 #. translators: %s: date and time.
-#: src/Premium/Core/BatchPanel.php:180
+#: src/Premium/Core/BatchPanel.php:176
 #, php-format
 msgid "Last sync: %s"
 msgstr ""
 
-#: src/Premium/Core/BatchPanel.php:186
+#: src/Premium/Core/BatchPanel.php:182
 msgid "No stock in this warehouse."
 msgstr ""
 
-#: src/Premium/Core/BatchPanel.php:191
+#: src/Premium/Core/BatchPanel.php:188
 #: src/Premium/Core/BatchReport.php:296
 #: templates/emails/wareferry-batches-expiring.php:49
 msgid "Batch"
 msgstr ""
 
-#: src/Premium/Core/BatchPanel.php:191
+#: src/Premium/Core/BatchPanel.php:188
 #: src/Premium/Core/BatchReport.php:297
 msgid "Lot"
 msgstr ""
 
-#: src/Premium/Core/BatchPanel.php:191
+#: src/Premium/Core/BatchPanel.php:188
 #: src/Premium/Core/BatchReport.php:298
 #: templates/emails/wareferry-batches-expiring.php:50
 msgid "Expiry"
 msgstr ""
 
-#: src/Premium/Core/BatchPanel.php:191
+#: src/Premium/Core/BatchPanel.php:188
 #: src/Premium/Core/BatchReport.php:299
 #: templates/emails/wareferry-batches-expiring.php:51
 msgid "Days left"
 msgstr ""
 
-#: src/Premium/Core/BatchPanel.php:191
+#: src/Premium/Core/BatchPanel.php:188
 #: src/Premium/Core/BatchReport.php:243
 #: src/Premium/Core/BatchReport.php:300
 msgid "State"
 msgstr ""
 
-#: src/Premium/Core/BatchPanel.php:191
+#: src/Premium/Core/BatchPanel.php:188
 #: src/Premium/Core/BatchReport.php:301
 msgid "Available"
 msgstr ""
 
-#: src/Premium/Core/BatchPanel.php:191
+#: src/Premium/Core/BatchPanel.php:188
 #: src/Premium/Core/BatchReport.php:302
 msgid "Reserved"
 msgstr ""
 
-#: src/Premium/Core/BatchPanel.php:219
+#: src/Premium/Core/BatchPanel.php:236
 #: src/Premium/Core/BatchReport.php:213
 msgid "Defective"
 msgstr ""
 
-#: src/Premium/Core/BatchPanel.php:220
+#: src/Premium/Core/BatchPanel.php:237
 #: src/Premium/Core/BatchReport.php:214
 msgid "Damaged"
 msgstr ""
 
-#: src/Premium/Core/BatchPanel.php:221
+#: src/Premium/Core/BatchPanel.php:238
 #: src/Premium/Core/BatchReport.php:215
 msgid "Pending inspection"
 msgstr ""
 
-#: src/Premium/Core/BatchPanel.php:229
+#: src/Premium/Core/BatchPanel.php:246
 #: src/Premium/Core/BatchReport.php:212
 msgid "OK"
 msgstr ""
 
-#: src/Premium/Core/BatchPanel.php:230
+#: src/Premium/Core/BatchPanel.php:247
 #: src/Premium/Core/BatchReport.php:209
 msgid "Expiring soon"
 msgstr ""
 
-#: src/Premium/Core/BatchPanel.php:231
+#: src/Premium/Core/BatchPanel.php:248
 #: src/Premium/Core/BatchReport.php:210
 msgid "Sell-by date reached"
 msgstr ""
 
-#: src/Premium/Core/BatchPanel.php:232
+#: src/Premium/Core/BatchPanel.php:249
 #: src/Premium/Core/BatchReport.php:211
 msgid "Expired"
 msgstr ""
@@ -1042,19 +1104,19 @@ msgstr ""
 msgid "Scheduled switch cancelled."
 msgstr ""
 
-#: src/Premium/Core/PartialShipmentEmail.php:52
+#: src/Premium/Core/PartialShipmentEmail.php:53
 msgid "Order partially shipped"
 msgstr ""
 
-#: src/Premium/Core/PartialShipmentEmail.php:53
+#: src/Premium/Core/PartialShipmentEmail.php:54
 msgid "Sent to the customer when part of an order split between warehouses ships while the rest has not yet."
 msgstr ""
 
-#: src/Premium/Core/PartialShipmentEmail.php:80
+#: src/Premium/Core/PartialShipmentEmail.php:81
 msgid "Part of your {site_title} order #{order_number} has shipped"
 msgstr ""
 
-#: src/Premium/Core/PartialShipmentEmail.php:87
+#: src/Premium/Core/PartialShipmentEmail.php:88
 msgid "Part of your order is on its way"
 msgstr ""
 
@@ -1169,23 +1231,23 @@ msgstr ""
 msgid "Other fulfillers that hold this product. The routing rules choose which one ships each order."
 msgstr ""
 
-#: src/Premium/Core/StockSync.php:149
+#: src/Premium/Core/StockSync.php:180
 msgid "Stock (Pro)"
 msgstr ""
 
-#: src/Premium/Core/StockSync.php:153
+#: src/Premium/Core/StockSync.php:184
 msgid "Stock sync"
 msgstr ""
 
-#: src/Premium/Core/StockSync.php:155
+#: src/Premium/Core/StockSync.php:186
 msgid "Set the stock of fulfilled products from the warehouse every hour"
 msgstr ""
 
-#: src/Premium/Core/StockSync.php:157
+#: src/Premium/Core/StockSync.php:188
 msgid "Only products assigned to this warehouse that manage stock. Units in orders not yet accepted by the warehouse are subtracted."
 msgstr ""
 
-#: src/Premium/Core/StockSync.php:164
+#: src/Premium/Core/StockSync.php:195
 msgid "Batches expiring sooner stop counting as stock. Each product can override it. Products without expiry dates are not affected."
 msgstr ""
 
@@ -1288,56 +1350,4 @@ msgstr ""
 
 #: wareferry-for-winit.php:130
 msgid "Wareferry for WINIT is missing its autoloader. Please reinstall the plugin from a release package."
-msgstr ""
-
-#: src/Core/Admin/SettingsIntegration.php
-msgid "Order reference prefix"
-msgstr ""
-
-#. translators: %d: maximum number of characters.
-#: src/Core/Admin/SettingsIntegration.php
-#, php-format
-msgid "Optional. Goes before the order number in the reference sent to the warehouse (for example SHOP1-1234). Use it when several stores share one warehouse account, or after reinstalling the store: warehouses can reject a reference they have seen before, even from a cancelled order. Letters, digits, hyphens and underscores, up to %d characters. Orders already sent keep their reference."
-msgstr ""
-
-#: src/Core/Order/CancelOnClose.php
-msgid "The order was closed in the store: asking the warehouse to cancel it."
-msgstr ""
-
-#: src/Core/Order/FailureNotice.php
-msgid "no reason given"
-msgstr ""
-
-#. translators: 1: order number, 2: fulfiller name.
-#: src/Core/Order/FailureNotice.php
-#, php-format
-msgid "Order #%1$s was not accepted by %2$s"
-msgstr ""
-
-#. translators: 1: order number, 2: fulfiller name, 3: reason, 4: link to the order.
-#: src/Core/Order/FailureNotice.php
-#, php-format
-msgid ""
-"Order #%1$s could not be sent to %2$s, which answered: %3$s\n"
-"\n"
-"The order will not be sent again on its own. Fix the problem and press \"Send\" on the order:\n"
-"%4$s"
-msgstr ""
-
-#. translators: %s: the error message.
-#: src/Premium/Core/Automation.php
-#, php-format
-msgid "Unexpected error while checking the order: %s"
-msgstr ""
-
-#. translators: %s: PHP code to add to wp-config.php.
-#: src/Core/Admin/ConnectionTester.php
-#, php-format
-msgid "Connected to the simulated warehouse: no request left this site, so your credentials were not checked. To test them, add %s to wp-config.php."
-msgstr ""
-
-#. translators: %s: PHP code to add to wp-config.php.
-#: src/Core/Admin/SettingsIntegration.php
-#, php-format
-msgid "This is a local or development site, so orders, lists and the connection test use a simulated warehouse and nothing is sent. To use the real API, add %s to wp-config.php."
 msgstr ""

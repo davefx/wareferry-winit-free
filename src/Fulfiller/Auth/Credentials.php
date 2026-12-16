@@ -147,7 +147,24 @@ final class Credentials {
 	 * Whether every credential is present: WINIT requires all five on every request.
 	 */
 	public function is_complete(): bool {
-		return '' !== $this->app_key && '' !== $this->token && '' !== $this->client_id && '' !== $this->client_secret && '' !== $this->platform;
+		return array() === $this->missing();
+	}
+
+	/**
+	 * The credentials that are still empty, named as the settings screen names them.
+	 *
+	 * @return string[]
+	 */
+	public function missing(): array {
+		$names = array(
+			'seller account' => $this->app_key,
+			'token'          => $this->token,
+			'client ID'      => $this->client_id,
+			'client secret'  => $this->client_secret,
+			'platform code'  => $this->platform,
+		);
+
+		return array_keys( array_filter( $names, static fn( string $value ): bool => '' === $value ) );
 	}
 
 	/**

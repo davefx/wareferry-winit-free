@@ -333,12 +333,14 @@ class SettingsIntegration extends WC_Integration {
     }
 
     /**
-     * The settings, then the "More plugins" link.
+     * The settings, the fulfiller's own notice, then the "More plugins" link.
      *
      * @return void
      */
     public function admin_options() {
         parent::admin_options();
+        echo SettingsNotice::html( $this->fulfiller );
+        // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- escaped in SettingsNotice::html().
         MorePlugins::render( MorePlugins::is_open(), admin_url( 'admin.php?page=wc-settings&tab=integration&section=' . $this->id ) );
     }
 
